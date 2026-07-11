@@ -1,0 +1,2 @@
+Place your actual resume file here as `resume.pdf` so the Download Resume
+button, resume preview modal, and QR code all work against a real file.

@@ -1,0 +1,45 @@
+{
+  "name": "anirudh-sharma-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "next": "15.5.20",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "typescript": "5.6.3",
+    "@types/node": "22.9.0",
+    "@types/react": "19.0.1",
+    "@types/react-dom": "19.0.1",
+    "tailwindcss": "4.3.2",
+    "@tailwindcss/postcss": "4.3.2",
+    "postcss": "8.4.49",
+    "framer-motion": "11.15.0",
+    "gsap": "3.12.5",
+    "lucide-react": "0.468.0",
+    "react-icons": "5.4.0",
+    "lenis": "1.1.18",
+    "@tsparticles/react": "3.0.0",
+    "@tsparticles/engine": "3.7.1",
+    "@tsparticles/slim": "3.7.1",
+    "next-themes": "0.4.4",
+    "zod": "3.24.1",
+    "react-hook-form": "7.54.2",
+    "@hookform/resolvers": "3.9.1",
+    "clsx": "2.1.1",
+    "tailwind-merge": "2.5.5",
+    "class-variance-authority": "0.7.1",
+    "qrcode.react": "4.2.0",
+    "cmdk": "1.0.4"
+  },
+  "devDependencies": {
+    "eslint": "9.16.0",
+    "eslint-config-next": "15.5.20",
+    "@eslint/eslintrc": "3.2.0"
+  }
+}
